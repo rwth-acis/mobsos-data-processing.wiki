@@ -3,7 +3,7 @@
 In this manual, we describe how to get started with MobSOS Data Processing. You will learn how to monitor a node and log data of a service. 
 
 ### 1. Get Started
-Set up the database. You can find a different sql files in the [bin](../blob/master/bin) folder:
+Set up the database. You can find different sql files in the [bin](../blob/master/bin) folder:
 * [MySQL](../blob/master/bin/create_database_MySQL.sql) 
 * [DB2](../blob/master/bin/create_database_DB2.sql)
 
