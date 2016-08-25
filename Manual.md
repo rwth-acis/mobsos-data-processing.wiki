@@ -37,7 +37,7 @@ You can use the following line as a template:
 ```java
 L2pLogger.logEvent(Event.SERVICE_CUSTOM_MESSAGE_X, getContext().getMainAgent(), "Provide here some information that can be evaluated");
 ``` 
-For different events just replace X with a different number. There exist a list of [built-in monitoring events](Built-In-Monitoring-Events)
+For different events just replace X with a different number. There exist a list of [built-in monitoring events](Built-In-Monitoring-Events).
 The logged data can be evaluated by the [MobSOS Success Modeling](https://github.com/rwth-acis/mobsos-success-modeling) by an _xml file_ containing the specified success model.
 
 
