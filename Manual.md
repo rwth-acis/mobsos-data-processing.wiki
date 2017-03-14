@@ -2,23 +2,7 @@
 
 In this manual, we describe how to get started with MobSOS Data Processing. You will learn how to monitor a node and log data of a service. 
 
-### 1. Get Started
-Set up the database. You can find different sql files in the [bin](../blob/master/bin) folder:
-* [MySQL](../blob/master/bin/create_database_MySQL.sql) 
-* [DB2](../blob/master/bin/create_database_DB2.sql)
-
-After that configure the [property](../blob/master/etc/i5.las2peer.services.monitoring.processing.MonitoringDataProcessingService.properties) file of the service and enter your database credentials.
-
-```INI
-databaseTypeInt = 2
-databaseUser = exampleuser
-databasePassword = examplepass
-databaseName = exampledb
-databaseHost = localhost
-databasePort = 3306
-```
-
-### 2. Monitor a Node
+### 1. Monitor a Node
 Add the `--observer` when you start a las2peer node with the L2pNodeLauncher. For example: 
 
 ```Shell
@@ -26,7 +10,7 @@ java -cp "lib/*" i5.las2peer.tools.L2pNodeLauncher -p 9010 --observer "startServ
 ```
 *Notice: The node and MobSOS Data Processing have to be in one las2peer network. Otherwise no data will be collected.*
 
-### 3. Monitor a Service
+### 2. Monitor a Service
 If you want to monitor a service add the following line to the property file of your service:
 ```ini
 monitor = TRUE
