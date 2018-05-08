@@ -11,11 +11,6 @@ java -cp "lib/*" i5.las2peer.tools.L2pNodeLauncher -p 9010 --observer "startServ
 *Notice: The node and MobSOS Data Processing have to be in one las2peer network. Otherwise no data will be collected.*
 
 ### 2. Monitor a Service
-If you want to monitor a service add the following line to the property file of your service:
-```ini
-monitor = TRUE
-```
-
 To publish a monitoring event please use the **Context.get().monitorEvent(...)** methods. These special events are also written into a separate log file, so that they are distinguishable from the standard logs.
 
 _Choose the monitoring over the local logging whenever you can, so that you enable rich analytics for your application._
