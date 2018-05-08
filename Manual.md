@@ -16,11 +16,14 @@ If you want to monitor a service add the following line to the property file of 
 monitor = TRUE
 ```
 
-To publish a monitoring event please use the static **L2pLogger.logEvent(...)** methods. These special events are also written to the log file with log level FINER. This way they don't appear on the console with default levels. Since monitoring requires a las2peer context, it's only possible to log events from inside a L2pThread, which should be usually the case for a las2peer service.
+To publish a monitoring event please use the **Context.get().monitorEvent(...)** methods. These special events are also written into a separate log file, so that they are distinguishable from the standard logs.
+
+_Choose the monitoring over the local logging whenever you can, so that you enable rich analytics for your application._
+
 You can use the following line as a template:
 ```java
-L2pLogger.logEvent(Event.SERVICE_CUSTOM_MESSAGE_X, getContext().getMainAgent(), "Provide here some information that can be evaluated");
-``` 
+Context.get().monitorEvent(MonitoringEvent.SERVICE_CUSTOM_MESSAGE_X, "Provide here some information that can be evaluated");
+```
 For different events just replace X with a different number. There exists a list of [built-in monitoring events](Built-In-Monitoring-Events).
 The logged data can be evaluated by the [MobSOS Success Modeling](https://github.com/rwth-acis/mobsos-success-modeling) by an _xml file_ containing the specified success model.
 
