@@ -22,7 +22,7 @@ Context.get().monitorEvent(MonitoringEvent.SERVICE_CUSTOM_MESSAGE_X, "Provide he
 For different events just replace X with a different number. There exists a list of [built-in monitoring events](Built-In-Monitoring-Events).
 The logged data can be evaluated by the [MobSOS Success Modeling](https://github.com/rwth-acis/mobsos-success-modeling) by an _xml file_ containing the specified success model.
 
-For more information see the[las2peer Wiki](https://github.com/rwth-acis/las2peer-Template-Project/wiki/API%3A-Logging-and-Monitoring)
+For more information see the [las2peer Wiki](https://github.com/rwth-acis/las2peer-Template-Project/wiki/API%3A-Logging-and-Monitoring)
 
 
 
